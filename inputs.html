@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<head></head>
+<body>
+    <form>
+    <h1>Participant Details</h1>
+    <div>
+    <div>
+    <label for = "Name">Full Name</label><br>
+    <input type = "text" id = "Name" name = "Full-name" placeholder = "Khushi Poddar" maxlength = "50" minlength = "3" required autofocus><br><br>
+    </div>
+    
+    <div>
+        <label for = "mail">College Email</label><br>
+        <input type = "text" required pattern = ".+@vit\.ac\.in" id = "mail" name = "College-email" placeholder = "xyz@vitstudent.ac.in"><br><br>
+    </div>
+
+    <div>
+    <label for="mobile">Mobile Number:</label><br>
+    <input type = "tel" inputmode = "numeric" pattern = "[0-9]{10}" maxlength = "10" required id = "mobile" name = "Contact-num"><br><br>
+    </div>
+
+    <div>
+        <label for = "reg_no">Registration Number</label><br>
+        <input type = "text" id = "reg_no" name = "registration_no" value = "25BCE2448" readonly><br><br>
+    </div>
+
+    <div>
+        <label for = "pwd">Password</label><br>
+        <input type = "password" minlength = "8" required id = "pwd" name = "password"><br><br>
+    </div>
+
+    <div>
+        <label for = "Dob">Date of birth</label><br>
+        <input type = "date" min = "1995-01-01" max = "2008-12-31"><br><br>
+    </div>
+
+    <div>
+        <label for ="Gender">Gender</label>
+        <input type = "radio" name = "Gender" value = "female">Female
+        <input  type = "radio" name = "Gender" value = "male">Male
+        <input type = "radio" name = "Gender" value = "transgender">Transgender
+        <input type = "radio"  name = "Gender" value = "Prefer Not to Say" checked>Prefer Not to Say
+    </div>
+    </div>
+
+    <div>
+        <h1> Academic And Event Section</h1>
+        
+        <div>
+            <label>Programme</label>
+            <select name="programme" required>
+
+              <option value="" disabled>-- Select programme --</option>
+
+             <optgroup label="Undergraduate">
+              <option value="btech">B.Tech</option>
+              <option value="bsc">B.Sc</option>
+             </optgroup>
+
+             <optgroup label="Postgraduate">
+             <option value="mca" selected>MCA</option>
+             <option value="mtech">M.Tech</option>
+             <option value="mba">MBA</option>
+             </optgroup>
+
+            </select>
+         </div>
+
+        <div>
+            <label for = "yos"> Year of Study</label>
+            <input type = "number" max = "5" min = "1">
+        </div>
+
+        <div>
+            <label for = "College_NAme">College Name</label>
+            <input type = "text" id = "college" name = "College" list = "Colleges" required>
+            <datalist id = "Colleges">
+                <option value ="Vit Chennai">
+                </option>
+                <option value = "Vit Vellore"></option>
+            </datalist>
+        </div>
+
+        <div>
+            <label for = "Events">Events</label>
+            <input type = "Checkbox" Name = "Events" value = "Event-1">Event-1
+            <input type = "Checkbox" Name = "Events" value = "Event-2">Event-2
+            <input type = "Checkbox" Name = "Events" value = "Event-3">Event-3
+        </div>
+
+        <div>
+            <label for = "pref_Date">Preferred arrival Date</label>
+            <input type = "date" min = "2027-02-01" max = "2027-02-03">
+        </div>
+        <div>
+            <label for = "mSLot">Meal Slots</label>
+            <input type = "time" name = "mSLot" min = "12:00" max = "15:00" step = "1800">
+        </div>
+    </div>
+
+    <div>
+        <h1>Preferences and uploads</h1>
+        <div>
+            <label for = "r"> Resume Upload</label>
+            <input type = "file" name = "resume" accept = ".pdf, .doc, .docx">
+        </div>
+
+        <div>
+            <label for = "p">Photographs</label>
+            <input type = "file" name = "photos" multiple accept = ".jpg, .png">
+        </div>
+
+        <div>
+            <label for = "tc">Technical Confidence</label>
+            <input type = "range" min = "0" max = "10" step = "1" oninput ="result.value = this.value">
+            <output id = "result">5</output>
+        </div> 
+
+        <div>
+            <label for ="col"> Colour</label>
+            <input type = "color" name = "color-chosen" value="red" >
+        </div>
+        <div>
+            <label for = "size">T-shirt</label>
+            <input type = "radio" name = "size" value = "S">S
+            <input type = "radio" name = "size" value = "M">M 
+            <input type = "radio" name = "size" value = "Xl">Xl
+            <input type = "radio" name = "size" value = "XXl">XXl
+        </div>
+        <div>
+            <label for = "Why">WHy Should we Select you</label><br>
+            <textarea rows ="5" cols = "50" maxlength = "300"></textarea>
+        </div>
+    </div>
+
+    <input type = "Checkbox" required> Iconfirm ytfuigo
+    <input type = "submit" value = "Registration">
+    <input type = "reset" value = "Clear form "> 
+    <input type = "button"> Check Availabiity 
+    </form>
+</body>
+</html>

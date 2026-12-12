@@ -1,0 +1,175 @@
+<html>
+    <head>
+        <title>National Technology Summit 2027</title>
+    </head>
+    <body>
+        <div><h1>National Technlogy Summit 2027</h1>
+        <h3>Khushi Poddar [25BE2448]</h3>
+        <form>
+            <div>
+                <label for = "Fname">Full Name</label>
+                <input type = "text" id = "Fname" name = "FullName" required autofocus placeholder="Khushi Poddar" maxlength = "50" minLength = "3" pattern = "[A-Za-z ]+"><br><br>
+            </div>
+
+             <div>
+                <label for = "email">College-Email</label>
+                <input type = "email" id = "email" name = "c_email" required  placeholder="xyz@vitstudent.ac.in" pattern = ".+@vitstudent\.ac\.in" title = "Enter valid email"><br><br>
+            </div>
+            <div>
+                <label for = "number">Mobile Number</label>
+                <input type = "text" inputmode = "numeric" id = "num" name = "phoneNumber" required  placeholder="10 digits" maxlength = "10"  pattern = "[0-9]{10}"><br><br>
+            </div>
+            <div>
+                <label for = "Registration_Number">Registration Number</label>
+                <input type = "text" id = "Registration_Number" name = "Registration Number"  value = "25BCE2448" required  readonly><br><br>
+            </div>
+            <div>
+                <label for = "Status">Application Status</label>
+                <input type = "text" id = "Status" name = "app_status" value = "pending Verification" disabled><br><br>
+            </div>
+            <div>
+                <input type = "hidden" id = "appId" name = "application_id" value = "TECH2027001"><br><br>
+            </div>
+            <div>
+                <label for = "pwd">Password</label>
+                <input type = "password" id = "pwd" name = "password" required  maxlength = "20" minLength = "8" pattern = "(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,20}"><br><br>
+            </div>
+            <div>
+                <label for = "dob">Date OF birth</label>
+                <input type = "date" id = "date" name = "DOB" required  min = "1995-01-01" max = "2008-12-31"><br><br>
+            </div>
+            <div>
+                <label for = "gender">Gender</label>
+                <input type = "radio" name = "gender" value ="Female">Female
+                <input type = "radio" name = "gender" value ="male">male
+                <input type = "radio" name = "gender" value ="other">other
+                <input type = "radio" name = "gender" value ="Prefer_not_toSay" checked>Prefer Not to Say<br><br>
+            </div>
+            <div>
+                <label for = ""></label>
+                <input type = "text" id = "" name = "" required  placeholder="" maxlength = "" minLength = "" pattern = ""><br><br>
+            </div>
+
+            <div>
+                <label for = "prog">Degree Proramme</label>
+                <select name ="Degree Programme" required placeholder="--choose your degree--">
+                    <option value = "" disabled>--Select your Prog--</option>
+                    <optgroup label = "Undergraduate">
+                        <option value = "B.tech">B.tech</option>
+                        <option value = "B.Sc">B.tech</option>
+                    </optgroup>
+                    <optgroup label = "Postgrad">
+                        <option value = "MCA" selected>MCA</option>
+                    </optgroup>
+                </select>
+                <br><br>
+            </div>
+
+            <div>
+                <label for = "yos">Year of study</label>
+                <input type = "number" id = "yos" name = "yos" required  placeholder="" max = "5" min = "1" pattern = ""><br><br>
+            </div>
+
+            <div>
+                <label for = "gpa">Current Cgpa</label>
+                <input type = "number" id = "Cgpa" name = "Cgpa" required  placeholder="" min = "0" min = "10" step = "0.01" value = "8.75"><br><br>
+            </div>
+            <div>
+                <label for = "c_name">College Name</label>
+                <input type = "text" id = "c_name" name = "college Name" required list = "C_names"><br><br>
+                <datalist id = "C_names">
+                    <option value = "Vit"> Vit
+                    </option>
+                    <option value = "Srm"></option>
+                </datalist>
+            </div>
+            <div>
+                <label for = "deptc"> Department Code</label>
+                <input type = "text" id = "deptc" name = "code" required  placeholder="CSE2027" pattern = "[A-Z]{3}[0-9]{4}" title = "3Uppercase Letters and 4 numbers"><br><br>
+            </div>
+
+            <div>
+                <label for = "gradmonth"> Graduation Month</label>
+                <input type = "month" id = "" name = "" required  placeholder="" min = "2027-01" max = "2032-12" pattern = ""><br><br>
+            </div>
+            <div>
+                <label for = "url">Url</label>
+                <input type = "url" id = "url" name = "url"  placeholder="https://example.com" maxlength = "" minLength = "" pattern = ""><br><br>
+            </div>
+            <div>
+                <label for = "Technical_Events">Technical Events</label>
+                <select id = "Technical_Events" name = "event"  required size = "5" multiple>
+                    <option value ="Hackethon">Hackethon</option>
+                    <option value = "Competetive Programmign">A</option>
+                    <option value ="b">B</option>
+                    <option value = "a Programmign">C</option>
+                    <option value ="c" selected>d</option>
+                    <option value = "d Programmign">e</option>
+                </select>
+            </div>
+            <div>
+                <label for = "Wshops">Workshops</label>
+                <input type = "checkbox" id = "Wshops" name = "workshops" value = "cc">CC 
+                <input type = "checkbox" id = "Wshops" name = "workshops" value = "ac">AC 
+                <input type = "checkbox" id = "Wshops" name = "workshops" value = "bc">BC 
+                <br><br>
+            </div>
+            <div>
+                <label for = "resume">Upload Resume</label>
+                <input type = "file" id = "resume" name = "resume" required  accept = ".pdf, .doc, .docx"><br><br>
+            </div>
+            <div>
+                <label for = "video">Project Demo</label>
+                <input type = "file" id = "video" name = "Proj_demo" required  accept = "video/*"><br><br>
+            </div>
+               <div>
+                <label for = "Technical_Prof"></label>
+                <input type = "range" id = "Technical_Prof" name = "Technical_Prof" required  min = "0" max = "100" value = "50"
+                oninput = "result.value = this.value"><output id = "result">50</output>%
+
+                <label for = "bc">Bagde Colour</label>
+                <input type = "color" id = "bc" name = "bc" required  value = "red" placeholder="" maxlength = "" minLength = "" pattern = ""><br><br>
+            </div>
+
+            <!-- 6. T-shirt Size -->
+<div>
+  <label>T-shirt Size:</label><br>
+  
+  <input type="radio" id="sizeS" name="tshirtSize" value="S" required>
+  <label for="sizeS">S</label>
+
+  <input type="radio" id="sizeM" name="tshirtSize" value="M">
+  <label for="sizeM">M</label>
+
+  <input type="radio" id="sizeL" name="tshirtSize" value="L">
+  <label for="sizeL">L</label>
+
+  <input type="radio" id="sizeXL" name="tshirtSize" value="XL">
+  <label for="sizeXL">XL</label>
+
+  <input type="radio" id="sizeXXL" name="tshirtSize" value="XXL" title = "Out of stock "disabled>
+  <label for="sizeXXL">XXL</label>
+</div>
+<br>
+
+<!-- 7. Why should we select you? -->
+<div>
+  <label for="reason">Why should we select you?</label><br>
+  <textarea 
+    id="reason" 
+    name="selectionReason" 
+    rows="6" 
+    cols="60" 
+    minlength="50" 
+    maxlength="400" 
+    placeholder="Tell us about your skills, projects, and enthusiasm (50–400 characters)..." 
+    required
+  ></textarea>
+</div>
+        <input type= "submit" value = "Register">
+        <input type = "reset" value = "Clear Form">
+        <input type = "button" value = "Check Validity">
+        </form>
+        </div>
+    </body>
+</html>
